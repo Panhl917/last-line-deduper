@@ -1,3 +1,2 @@
-import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
-const file = readdirSync('/input')[0];
-writeFileSync('/output/' + file.slice(0, -2) + 'out', readFileSync('/input/' + file).map((line) => line ^32/((line |32)%97<26)));
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+writeFileSync('/output/' + readdirSync('/input').join().slice(0, -2) + 'out', readFileSync('/input/' + readdirSync('/input')).map((line) => line^32/((line|32)%97<26)));
